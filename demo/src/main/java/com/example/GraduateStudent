@@ -1,0 +1,14 @@
+package com.example;
+
+public class GraduateStudent
+        extends Student {
+
+    public GraduateStudent(String name) {
+        super(name);
+    }
+
+    @Override
+    public void computeCourseGrade() {
+        courseGrade = "A";
+    }
+}

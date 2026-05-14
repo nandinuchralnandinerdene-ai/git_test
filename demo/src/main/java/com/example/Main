@@ -1,0 +1,14 @@
+package com.example;
+
+public class Main {
+
+    public static void main(String[] args) {
+
+        Database d1 = Database.getInstance();
+        Database d2 = Database.getInstance();
+
+        d1.connect();
+
+        System.out.println(d1 == d2);
+    }
+}

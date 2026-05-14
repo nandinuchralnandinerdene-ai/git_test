@@ -1,0 +1,24 @@
+package com.example;
+
+public class Main2 {
+
+    public static void main(String[] args) {
+
+        Pet[] pets = new Pet[5];
+
+        pets[0] = PetFactory.createPet("dog", "Banhar");
+        pets[1] = PetFactory.createPet("cat", "Muur");
+        pets[2] = PetFactory.createPet("bird", "Shuvuu");
+        pets[3] = PetFactory.createPet("dog", "Jijgee");
+        pets[4] = PetFactory.createPet("cat", "Tomoo");
+
+        for (Pet p : pets) {
+
+            System.out.println(
+                    p.getName()
+                    + " : "
+                    + p.speak()
+            );
+        }
+    }
+}

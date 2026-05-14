@@ -1,0 +1,28 @@
+package com.example;
+
+public class Main3 {
+
+    public static void main(String[] args) {
+
+        UndergraduateStudent s1 =
+                new UndergraduateStudent("Bat");
+
+        UndergraduateStudent copy =
+                (UndergraduateStudent) s1.clone();
+
+        s1.computeCourseGrade();
+        copy.computeCourseGrade();
+
+        System.out.println(
+                s1.getName()
+                + " : "
+                + s1.getCourseGrade()
+        );
+
+        System.out.println(
+                copy.getName()
+                + " : "
+                + copy.getCourseGrade()
+        );
+    }
+}
